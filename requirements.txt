@@ -1,4 +1,4 @@
-pip install streamlit
-pip install tensorflow
-pip install scikit-learn
-pip install joblib
+ streamlit
+ tensorflow
+ scikit-learn
+ joblib
